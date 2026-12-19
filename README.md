@@ -2,6 +2,10 @@
 
 A Streamlit web app that generates **blog posts, social media captions and text summaries** from a topic and a tone, using the OpenRouter API.
 
+## 🚀 Live Demo
+
+[Click here to try AI Content Generator](https://ai-content-generator-m3unsnxjuqo4wfrdsf8dok.streamlit.app/)
+
 ## Features
 - 3 content types: Blog post, Social media caption (3 options), Text summary
 - 6 tones: Professional, Friendly, Funny, Inspirational, Persuasive, Informative
